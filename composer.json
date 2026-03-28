@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/asterisk-ami-commands-guide",
+    "description": "Asterisk AMI Commands Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "asterisk",
+        "ami",
+        "commands",
+        "guide"
+    ],
+    "homepage": "https://vicistack.com/blog/asterisk-ami-commands-guide/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\AsteriskAmiCommandsGuide\\": "src/"
+        }
+    }
+}
